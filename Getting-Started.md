@@ -26,10 +26,14 @@
 ### 可获得物品
 
 - **调度台**（方块）
+- **便携式调度台**（物品，手持右键直接打开调度台界面）
 - **站台编辑器**（物品）
 - **区间信号机**（方块，可在 SIGNAL / CROSSING 模式间切换）
+- **道岔控制盒**（方块，紧贴 IR 道岔分支轨道放置，用红石走 IR 原生通道控制道岔）
 
 当前版本未提供生存模式合成配方，可在创造模式物品栏中获取（或由整合包/服务器管理员发放）。
+
+完整功能与操作流程见 [使用指南](Usage-Guide)。
 
 ### 第一次调度流程
 
@@ -46,6 +50,7 @@
    - 添加停靠站（地图选站台），设置停站秒数、限速、通过不停、循环；
    - 绑定车辆后点击「启动」。
 4. **信号与道口**：放置「区间信号机」，右键配置模式与区间/半径；区间占用时输出红石信号 15。
+5. **道岔控制**：在道岔分支轨道旁紧贴放置「道岔控制盒」，右键选择直行 / 转弯 / 自动（有红石=转弯，无红石=直行）。
 
 ### 常用命令（OP 等级 2）
 
@@ -84,10 +89,14 @@
 ### Obtainable Items
 
 - **Dispatch Desk** (block)
+- **Portable Dispatch Desk** (item; right-click while holding it to open the dispatch desk UI)
 - **Platform Editor** (item)
 - **Block Signal** (block; can switch between SIGNAL and CROSSING modes)
+- **Switch Control Box** (block; place against an IR switch branch track, drives the turnout via IR's native redstone channel)
 
 No survival crafting recipes are provided in the current version; obtain them from the creative inventory (or via modpack/server administration).
+
+See the [Usage Guide](Usage-Guide) for the full feature walkthrough.
 
 ### First Dispatch Walkthrough
 
@@ -104,6 +113,7 @@ No survival crafting recipes are provided in the current version; obtain them fr
    - add stops (pick platforms on the map), set dwell seconds, speed limit, pass-through and loop;
    - bind the vehicle and click **Start**.
 4. **Signals & crossings**: place a Block Signal and right-click to configure mode and region/radius; occupied sections output redstone 15.
+5. **Switch control**: place a Switch Control Box directly against an IR switch branch track and right-click to pick Straight / Turn / Auto (powered = turn, unpowered = straight).
 
 ### Common Commands (OP level 2)
 
